@@ -8,10 +8,10 @@
 
 Summary:	C++ library for loading Gigasampler files and DLS Level 1/2 files
 Name:	gig
-Version:	4.6.0
-Release:	2
+Version:	4.6.1
+Release:	1
 # Note: akai library is LGPL
-License:	GPLv2 and LGPL-2.0
+License:	GPL-2.0-only and LGPL-2.0-only
 Group:	Sound/Utilities
 Url:		https://www.linuxsampler.org/libgig/
 Source0:	https://download.linuxsampler.org/packages/%{oname}-%{version}.tar.bz2
@@ -78,7 +78,7 @@ Header files for developers using %{libname}.
 %package -n %{libakai}
 Summary:	C++ library for accessing AKAI disk images
 Group:	System/Libraries
-License:	LGPLv2
+License:	LGPL-2.0-only
 
 %description -n %{libakai}
 Akai library for accessing AKAI disk images.
@@ -92,7 +92,7 @@ Akai library for accessing AKAI disk images.
 %package -n %{devakai}
 Summary:	Header files for developers
 Group:	Development/C++
-License:	LGPLv2
+License:	LGPL-2.0-only
 Requires:	%{libakai} = %{version}-%{release}
 Provides:	%{name}-akai-devel = %{version}-%{release}
 
